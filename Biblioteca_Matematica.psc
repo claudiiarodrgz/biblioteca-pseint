@@ -22,3 +22,6 @@ Funcion resultado <- Dividir(a, b)
 		resultado <- 0
 	FinSi
 FinFuncion
+Funcion resultado <- Cuadrado(a)
+	resultado <- a * a
+FinFuncion
